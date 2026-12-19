@@ -1,0 +1,28 @@
+.gradle/
+**/build/
+local.properties
+.idea/
+*.iml
+
+# Android build outputs and local signing material
+*.apk
+*.aab
+*.ap_
+*.jks
+*.keystore
+key.properties
+keystore.properties
+
+# Native build output, IDE files, and temporary files
+.externalNativeBuild/
+.cxx/
+captures/
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# Unverified runtime binaries are retained only in the local source backup
+app/src/main/jniLibs/**/*.so
+app/src/main/assets/routing-helper.jar
+/gradle-wrapper.jar
